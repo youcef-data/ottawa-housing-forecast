@@ -1,0 +1,76 @@
+{
+  "audit": {
+    "rows_raw": 620,
+    "duplicates_removed": 20,
+    "outliers_removed": 4,
+    "missing_imputed": 30,
+    "rows_clean": 596
+  },
+  "best_model": "Ridge",
+  "residual_std_cad": 31360.94,
+  "models": [
+    {
+      "name": "Ridge",
+      "rmse": 31261.51,
+      "mae": 24954.12,
+      "r2": 0.9877,
+      "cv_rmse_mean": 33885.07
+    },
+    {
+      "name": "RandomForest",
+      "rmse": 61868.52,
+      "mae": 48592.18,
+      "r2": 0.9518,
+      "cv_rmse_mean": 63579.31
+    },
+    {
+      "name": "GradientBoosting",
+      "rmse": 43819.9,
+      "mae": 35655.29,
+      "r2": 0.9758,
+      "cv_rmse_mean": 46397.65
+    }
+  ],
+  "top_features": [
+    {
+      "feature": "sqft",
+      "importance": 0.2914
+    },
+    {
+      "feature": "property_type_Detached",
+      "importance": 0.118
+    },
+    {
+      "feature": "neighborhood_The Glebe",
+      "importance": 0.0746
+    },
+    {
+      "feature": "property_type_Condo",
+      "importance": 0.0697
+    },
+    {
+      "feature": "property_type_Townhouse",
+      "importance": 0.0647
+    },
+    {
+      "feature": "neighborhood_Westboro",
+      "importance": 0.053
+    },
+    {
+      "feature": "neighborhood_Orl\u00e9ans",
+      "importance": 0.0471
+    },
+    {
+      "feature": "neighborhood_Barrhaven",
+      "importance": 0.0439
+    },
+    {
+      "feature": "bedrooms",
+      "importance": 0.0437
+    },
+    {
+      "feature": "property_age",
+      "importance": 0.0425
+    }
+  ]
+}
