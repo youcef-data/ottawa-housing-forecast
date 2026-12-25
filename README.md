@@ -19,7 +19,7 @@ An **end-to-end data engineering, econometrics, and machine learning pipeline** 
 
 ### Quick Start
 ```bash
-git clone https://github.com/Souhill/ottawa-housing-forecast.git
+git clone https://github.com/youcef-data/ottawa-housing-forecast.git
 cd ottawa-housing-forecast
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
@@ -46,7 +46,7 @@ Un **pipeline complet de nettoyage de données, d'économétrie et de machine le
 
 ### Lancement rapide
 ```bash
-git clone https://github.com/Souhill/ottawa-housing-forecast.git
+git clone https://github.com/youcef-data/ottawa-housing-forecast.git
 cd ottawa-housing-forecast
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
